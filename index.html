@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Агрогородок Раков — культурное наследие Воложинского района</title>
+
+    <!-- SEO -->
+    <meta
+      name="description"
+      content="Агрогородок Раков — одно из самых красивых мест Воложинского района. Узнайте о его архитектуре, традициях и достопримечательностях."
+    />
+    <meta
+      name="keywords"
+      content="Раков, агрогородок, Воложин, Беларусь, достопримечательности, туризм, культура, архитектура"
+    />
+    <meta name="author" content="Проект Агрогородки Беларуси" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph (для соцсетей) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta
+      property="og:title"
+      content="Агрогородок Раков — жемчужина Воложинского района"
+    />
+    <meta
+      property="og:description"
+      content="Историческое место с уникальной архитектурой, музеями и живописной природой."
+    />
+    <meta property="og:url" content="https://example.com/rakov" />
+    <meta property="og:site_name" content="Агрогородки Беларуси" />
+    <meta property="og:image" content="https://example.com/preview.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Агрогородок Раков — культурное наследие Беларуси"
+    />
+    <meta
+      name="twitter:description"
+      content="Откройте для себя атмосферу старинного белорусского местечка."
+    />
+    <meta name="twitter:image" content="https://example.com/preview.jpg" />
+
+    <!-- Favicon (папка ./favicon/) -->
+    <link
+      rel="apple-touch-icon"
+      sizes="57x57"
+      href="./favicon/favicon-57x57.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="60x60"
+      href="./favicon/favicon-60x60.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="72x72"
+      href="./favicon/favicon-72x72.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="76x76"
+      href="./favicon/favicon-76x76.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="114x114"
+      href="./favicon/favicon-114x114.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="120x120"
+      href="./favicon/favicon-120x120.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="144x144"
+      href="./favicon/favicon-144x144.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="152x152"
+      href="./favicon/favicon-152x152.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="./favicon/favicon-180x180.png"
+    />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="./favicon/favicon-16x16.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./favicon/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="70x70"
+      href="./favicon/favicon-70x70.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="96x96"
+      href="./favicon/favicon-96x96.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="120x120"
+      href="./favicon/favicon-120x120.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="144x144"
+      href="./favicon/favicon-144x144.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="150x150"
+      href="./favicon/favicon-150x150.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="192x192"
+      href="./favicon/favicon-192x192.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="310x310"
+      href="./favicon/favicon-310x310.png"
+    />
+    <link
+      rel="shortcut icon"
+      href="./favicon/favicon.ico"
+      type="image/x-icon"
+    />
+
+    <!-- Windows Tiles -->
+    <meta name="msapplication-config" content="./favicon/browserconfig.xml" />
+    <meta name="msapplication-TileColor" content="#006b4e" />
+    <meta name="theme-color" content="#006b4e" />
+
+    <!-- Шрифт и стили -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="preloader" id="preloader">
+      <div class="preloader-content">
+        <div class="spinner"></div>
+        <p>Загрузка...</p>
+      </div>
+    </div>
+
+    <button class="scroll-to-top" id="scrollToTop" title="Наверх">
+      <svg
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+      >
+        <polyline points="18 15 12 9 6 15"></polyline>
+      </svg>
+    </button>
+    <!-- HEADER -->
+    <header id="header">
+      <div class="logo">
+        <img src="logo.png" alt="Логотип Раков" />
+        <span>АГРОГОРОДКИ</span>
+      </div>
+      <nav>
+        <a href="#about">О проекте</a>
+        <a href="#places">Что посмотреть</a>
+        <a href="#map">Карта</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="burger" id="burger">
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+    </header>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about">О проекте</a>
+      <a href="#places">Что посмотреть</a>
+      <a href="#map">Карта</a>
+      <a href="#contacts">Контакты</a>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Агрогородок Раков</h1>
+        <p>
+          Историческое место Воложинского района с уникальной архитектурой и
+          богатой культурой
+        </p>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <h2>О Ракове</h2>
+      <div class="about">
+        <img src="glob.jpg" alt="Раков" />
+        <div class="about-text">
+          <p>
+            Раков — один из древнейших населённых пунктов Беларуси, упоминается
+            в летописях с XV века. Сегодня агрогородок известен своей живописной
+            природой, храмами, музеем, а также фестивалем традиционной культуры.
+            Здесь сохранилась особая атмосфера старинного белорусского местечка.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLACES -->
+    <section id="places">
+      <h2>Что посмотреть</h2>
+      <div class="cards">
+        <div class="card">
+          <img src="Костёл Святого Духа.jpg" alt="Костёл Святого Духа" />
+          <div class="card-content">
+            <h3>Костёл Святого Духа</h3>
+            <p>
+              Построен в XVIII веке, является одной из главных
+              достопримечательностей Ракова и памятником архитектуры барокко.
+            </p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="Церковь Преображения Господня.jpg" alt="Церковь" />
+          <div class="card-content">
+            <h3>Церковь Преображения Господня</h3>
+            <p>
+              Красивая православная святыня, расположенная в центре агрогородка,
+              гармонично вписана в ландшафт.
+            </p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="Музей Януша Кушеля.jpg" alt="Музей Януша Кушеля" />
+          <div class="card-content">
+            <h3>Музей Януша Кушеля</h3>
+            <p>
+              Музей, посвящённый известному писателю и общественному деятелю,
+              уроженцу этих мест.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section>
+      <h2>Фотогалерея</h2>
+      <div class="gallery">
+        <img src="1.jpg" alt="Фото Ракова 1" />
+        <img src="2.jpg" alt="Фото Ракова 2" />
+        <img src="3.jpg" alt="Фото Ракова 3" />
+        <img src="4.jpg" alt="Фото Ракова 4" />
+      </div>
+    </section>
+
+    <!-- MAP -->
+    <section class="map" id="map">
+      <h2>Где находится</h2>
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2352.4302159232064!2d27.05496897693621!3d53.98424273466386!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46da4d1b6a1d7b75%3A0x18e2796220dc0111!2z0KDQvtGB0YHQuNGPLCDQoNC-0YHRgdC40Y8g0L_RgC4!5e0!3m2!1sru!2sby!4v1697654321000"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+      ></iframe>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contacts">
+      <div class="footer-container">
+        <div>
+          <div class="footer-logo">
+            <img src="logo.png" alt="Раков" />
+            <span>Агрогородок Раков</span>
+          </div>
+          <p>
+            Проект "Агрогородки Воложинского района" создан для популяризации
+            культурного и исторического наследия Беларуси.
+          </p>
+        </div>
+
+        <div>
+          <h3>Мы в соцсетях</h3>
+          <div class="social">
+            <a href="#" title="Facebook">f</a>
+            <a href="#" title="Instagram">i</a>
+            <a href="#" title="Twitter">𝕏</a>
+            <a href="#" title="YouTube">▶</a>
+          </div>
+        </div>
+
+        <div class="contact-form">
+          <h3>Обратная связь</h3>
+          <form>
+            <input type="text" placeholder="Ваше имя" required />
+            <input type="email" placeholder="Email" required />
+            <textarea rows="3" placeholder="Сообщение"></textarea>
+            <button type="submit">Отправить</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2025 Проект "Агрогородки Беларуси"</div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
